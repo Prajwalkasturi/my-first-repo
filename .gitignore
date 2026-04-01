@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+auth.json
+
+# playwright
+test-results/
+playwright-report/
+blob-report/
+
+# cache
+playwright/.cache/
+playwright/.auth/
+
+# optional
+.variant-index.json
